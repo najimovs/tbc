@@ -1,0 +1,42 @@
+{
+	"name": "tbc",
+	"version": "1.0.0",
+	"description": "Tiled Binary Container with O(1) offset addressing for fast range-based tile access",
+	"keywords": [
+		"binary",
+		"tile",
+		"tiles",
+		"container",
+		"range",
+		"http-range",
+		"cdn",
+		"grid"
+	],
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/najimovs/tbc.git"
+	},
+	"author": "Muhammadxon Najimov",
+	"license": "MIT",
+	"type": "module",
+	"exports": {
+		".": {
+			"browser": "./src/browser/index.js",
+			"default": "./src/node/index.js"
+		}
+	},
+	"types": "./index.d.ts",
+	"files": [
+		"src/",
+		"index.d.ts",
+		"README.md",
+		"LICENSE"
+	],
+	"engines": {
+		"node": ">=18"
+	},
+	"scripts": {
+		"test": "node --test test/*.test.js",
+		"test:watch": "node --test --watch test/*.test.js"
+	}
+}
